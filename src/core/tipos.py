@@ -1,7 +1,3 @@
-"""Datos inmutables del dominio AquaWatch (núcleo funcional).
-
-Aquí no hay lógica ni efectos secundarios: solo estructuras congeladas.
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass
